@@ -1,0 +1,428 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>حسین کریم‌زاده بارنجی | کارآموز وکالت دادگستری</title>
+<meta name="description" content="حسین کریم‌زاده بارنجی، کارآموز وکالت کانون وکلای دادگستری مرکز؛ دعاوی ملکی، قراردادی، مطالبات مالی، تنظیم قرارداد و لایحه.">
+<meta property="og:title" content="حسین کریم‌زاده بارنجی | کارآموز وکالت دادگستری">
+<meta property="og:description" content="امور حقوقی، قراردادها و مدیریت دعاوی. کانون وکلای دادگستری مرکز.">
+<meta property="og:image" content="img/hossein.jpg">
+<meta name="theme-color" content="#0c1322">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230c1322'/%3E%3Cg fill='none' stroke='%23c6a15b' stroke-width='3' stroke-linecap='round'%3E%3Cpath d='M32 12v38M20 50h24M14 20h36M14 20l-7 16h14zM50 20l-7 16h14z'/%3E%3C/g%3E%3C/svg%3E">
+<link rel="preload" href="fonts/vazirmatn.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fonts/naskh.woff2" as="font" type="font/woff2" crossorigin>
+<style>
+@font-face{font-family:Vazirmatn;src:url(fonts/vazirmatn.woff2) format("woff2");font-weight:100 900;font-display:swap;unicode-range:U+0600-06FF,U+0750-077F,U+0870-088E,U+0890-0891,U+0898-08E1,U+08E3-08FF,U+200C-200E,U+2010-2011,U+204F,U+2E41,U+FB50-FDFF,U+FE70-FE74,U+FE76-FEFC}
+@font-face{font-family:Vazirmatn;src:url(fonts/vazirmatn-latin.woff2) format("woff2");font-weight:100 900;font-display:swap;unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+2000-206F,U+2074,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+@font-face{font-family:Naskh;src:url(fonts/naskh.woff2) format("woff2");font-weight:700;font-display:swap}
+
+:root{
+  --night:#0c1322; --night-2:#121b2e; --night-3:#1a2540;
+  --ivory:#f4efe6; --ivory-2:#e9e2d4; --paper:#faf7f1;
+  --ink:#141b2b; --muted:#5d6475; --muted-d:#9aa3b5;
+  --gold:#c6a15b; --gold-d:#9c7b3c; --line:#ddd3c1; --line-d:rgba(198,161,91,.22);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{overflow-x:clip}
+html{scroll-behavior:smooth}
+body{font-family:Vazirmatn,Tahoma,sans-serif;color:var(--ink);background:var(--ivory);line-height:1.95;font-size:16px;-webkit-font-smoothing:antialiased}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:1120px;margin:0 auto;padding:0 24px}
+.serif{font-family:Naskh,serif;font-weight:700}
+
+/* ornament divider */
+.orn{display:flex;align-items:center;gap:14px;color:var(--gold)}
+.orn:before,.orn:after{content:"";height:1px;flex:1;background:linear-gradient(90deg,transparent,var(--gold))}
+.orn:after{background:linear-gradient(-90deg,transparent,var(--gold))}
+.orn i{width:8px;height:8px;transform:rotate(45deg);border:1px solid var(--gold)}
+
+/* ================= HERO (dark, judicial) ================= */
+.hero{background:var(--night);color:var(--ivory);position:relative;overflow:hidden;isolation:isolate}
+.hero:before{ /* subtle vignette + gold glow */
+  content:"";position:absolute;inset:0;z-index:-1;
+  background:radial-gradient(900px 520px at 78% 30%,rgba(198,161,91,.10),transparent 60%),
+             radial-gradient(700px 500px at 10% 90%,rgba(60,90,160,.16),transparent 60%);
+}
+.hero .scales{position:absolute;left:-90px;top:50%;width:560px;transform:translateY(-50%);opacity:.05;z-index:-1;color:var(--gold)}
+.nav{display:flex;justify-content:space-between;align-items:center;padding:22px 0;border-bottom:1px solid var(--line-d);font-size:13.5px;color:var(--muted-d)}
+.nav .brand{display:flex;align-items:center;gap:10px;color:var(--ivory);font-weight:700}
+.nav .brand svg{width:26px;height:26px;color:var(--gold)}
+.nav ul{display:flex;gap:26px;list-style:none}
+.nav ul a:hover{color:var(--gold)}
+.nav .cta-s{border:1px solid var(--gold);color:var(--gold);padding:7px 18px;border-radius:2px;font-weight:700;transition:.25s}
+.nav .cta-s:hover{background:var(--gold);color:var(--night)}
+
+.hero-in{display:grid;grid-template-columns:1.2fr .8fr;gap:64px;align-items:center;padding:84px 0 96px}
+.eyebrow{color:var(--gold);font-size:14px;font-weight:700;letter-spacing:.5px;display:flex;align-items:center;gap:12px}
+.eyebrow:before{content:"";width:36px;height:1px;background:var(--gold)}
+h1.name{font-family:Naskh,serif;font-weight:700;font-size:clamp(44px,6.4vw,76px);line-height:1.45;margin:18px 0 6px;letter-spacing:-.5px}
+h1.name small{display:block;font-size:.5em;color:var(--muted-d);font-weight:700;margin-top:4px}
+.hero .sub{font-size:17px;color:#d9d2c3;max-width:520px;margin-top:18px}
+.hero .meta{display:flex;flex-wrap:wrap;gap:10px 28px;margin-top:26px;font-size:14px;color:var(--muted-d)}
+.hero .meta b{color:var(--ivory);font-weight:700}
+.cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:36px}
+.btn{display:inline-flex;align-items:center;gap:10px;padding:14px 26px;border-radius:2px;font-weight:700;font-size:15px;border:1px solid currentColor;transition:.25s;cursor:pointer;font-family:inherit;background:none;color:inherit}
+.btn svg{width:19px;height:19px}
+.btn.gold{background:var(--gold);border-color:var(--gold);color:var(--night)}
+.btn.gold:hover{background:#d8b672}
+.btn.ghost{color:var(--ivory);border-color:rgba(244,239,230,.35)}
+.btn.ghost:hover{border-color:var(--gold);color:var(--gold)}
+
+/* portrait */
+.portrait{position:relative;justify-self:center;width:min(380px,100%)}
+.portrait .frame{position:relative;padding:12px;border:1px solid var(--line-d)}
+.portrait .frame:before{content:"";position:absolute;inset:-8px;border:1px solid rgba(198,161,91,.12);pointer-events:none}
+.portrait img{display:block;width:100%;height:auto;aspect-ratio:4/5;object-fit:cover;object-position:52% 28%;filter:saturate(.85) contrast(1.05)}
+.portrait .frame:after{content:"";position:absolute;inset:12px;background:linear-gradient(to top,rgba(12,19,34,.75),transparent 40%);pointer-events:none}
+.portrait figcaption{position:absolute;bottom:28px;right:30px;z-index:2;font-size:13px;color:var(--ivory);line-height:1.7}
+.portrait figcaption b{display:block;font-family:Naskh,serif;font-size:19px}
+.seal{position:absolute;left:-54px;bottom:46px;width:128px;height:128px;z-index:3;color:var(--gold);filter:drop-shadow(0 10px 20px rgba(0,0,0,.4))}
+.seal .ring{animation:spin 40s linear infinite;transform-origin:50% 50%}
+@keyframes spin{to{transform:rotate(360deg)}}
+
+/* ================= CONTENT ================= */
+section.art{padding:96px 0}
+section.art + section.art{border-top:1px solid var(--line)}
+.head{display:grid;grid-template-columns:220px 1fr;gap:40px;margin-bottom:44px;align-items:end}
+.head .no{color:var(--gold-d);font-size:13px;font-weight:800;letter-spacing:1px;border-top:2px solid var(--gold);padding-top:12px}
+.head h2{font-family:Naskh,serif;font-size:clamp(30px,3.6vw,42px);line-height:1.5}
+.head p{color:var(--muted);font-size:15px}
+.body-grid{display:grid;grid-template-columns:220px 1fr;gap:40px}
+
+.lead{font-size:clamp(18px,2vw,21px);line-height:2.15;color:#2a3142}
+.lead strong{color:var(--ink);font-weight:800;border-bottom:1px solid var(--gold)}
+
+.areas{display:grid;grid-template-columns:repeat(3,1fr);border-top:1px solid var(--line);border-right:1px solid var(--line)}
+.area{padding:28px 26px;border-left:1px solid var(--line);border-bottom:1px solid var(--line);transition:background .3s;position:relative}
+.area:hover{background:var(--paper)}
+.area .n{font-family:Naskh,serif;color:var(--gold-d);font-size:15px}
+.area h3{font-size:18px;font-weight:800;margin:2px 0 6px}
+.area p{font-size:14.5px;color:var(--muted);line-height:1.85}
+.docs{margin-top:30px;display:flex;flex-wrap:wrap;gap:8px 0;color:var(--muted);font-size:14.5px}
+.docs b{color:var(--ink);margin-left:14px}
+.docs span:not(:last-child):after{content:"·";margin:0 12px;color:var(--gold)}
+
+/* record (dark band) */
+section.record{background:var(--night);color:var(--ivory);border:0!important}
+section.record .head p{color:var(--muted-d)}
+section.record .head .no{color:var(--gold)}
+.stats{display:grid;grid-template-columns:repeat(4,1fr);border-top:1px solid var(--line-d)}
+.stat{padding:34px 0 10px;border-left:1px solid var(--line-d);padding-right:28px}
+.stat:last-child{border-left:0}
+.stat b{display:block;font-family:Naskh,serif;font-size:64px;line-height:1.3;color:var(--gold)}
+.stat span{font-size:14px;color:var(--muted-d)}
+.split{margin-top:46px;display:grid;grid-template-columns:1fr auto;gap:30px;align-items:center}
+.bar{display:flex;height:6px;overflow:hidden;gap:3px}
+.bar i{display:block}
+.legend{display:flex;gap:22px;font-size:13.5px;color:var(--muted-d);margin-top:12px;flex-wrap:wrap}
+.legend em{display:inline-block;width:9px;height:9px;margin-left:7px}
+.clean{display:flex;align-items:center;gap:12px;border:1px solid var(--line-d);padding:14px 20px;font-size:14.5px;font-weight:700}
+.clean svg{width:22px;height:22px;color:var(--gold)}
+
+/* timeline */
+.tl .ev{display:grid;grid-template-columns:170px 1fr;gap:24px;padding:24px 0;border-bottom:1px solid var(--line)}
+.tl .ev:first-child{padding-top:0}
+.ev time{font-size:13.5px;color:var(--gold-d);font-weight:700;padding-top:3px}
+.ev h3{font-size:18px;font-weight:800}
+.ev p{color:var(--muted);font-size:15px;margin-top:2px}
+.ev .now{display:inline-block;font-size:11px;background:var(--night);color:var(--gold);padding:0 8px;margin-right:8px;vertical-align:middle;font-weight:700}
+.sub-h{font-size:13px;font-weight:800;color:var(--gold-d);letter-spacing:.5px;margin:46px 0 10px}
+.edu{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.edu div{background:var(--paper);border:1px solid var(--line);padding:20px}
+.edu b{display:block;font-weight:800;line-height:1.7}
+.edu span{font-size:13.5px;color:var(--muted)}
+.courses{display:grid;grid-template-columns:1fr 1fr;gap:0 32px;direction:ltr;text-align:left}
+.courses li{list-style:none;padding:11px 0;border-bottom:1px solid var(--line);display:flex;justify-content:space-between;gap:12px;font-size:14.5px}
+.courses li i{color:var(--muted);font-style:normal;font-size:13px}
+
+/* contact */
+section.contact-s{background:var(--ivory-2)}
+.contact{display:grid;grid-template-columns:1.1fr .9fr;gap:32px;align-items:start}
+.notice{background:var(--paper);padding:40px 36px 32px;position:relative;box-shadow:0 30px 60px -40px rgba(12,19,34,.55)}
+.notice:before{content:"";position:absolute;inset:10px;border:1px solid var(--line);pointer-events:none}
+.notice .lh{display:flex;justify-content:space-between;align-items:center;font-size:12px;color:var(--muted);margin-bottom:6px}
+.notice h3{text-align:center;font-family:Naskh,serif;font-size:30px;margin:6px 0 14px}
+.field{display:grid;grid-template-columns:84px 1fr;gap:12px;align-items:center;padding:11px 0;border-bottom:1px solid var(--line);position:relative}
+.field label{font-weight:800;font-size:14px;color:var(--muted)}
+.field input,.field select,.field textarea{font:inherit;background:transparent;border:0;outline:0;color:var(--ink);width:100%;font-size:15px;resize:none}
+.field textarea{min-height:84px;line-height:1.9}
+.field:focus-within{border-bottom-color:var(--gold)}
+.sendrow{display:flex;gap:10px;margin-top:24px;flex-wrap:wrap}
+.sendrow .btn{flex:1;justify-content:center;font-size:14px;padding:12px 14px}
+.sendrow .btn.dark{background:var(--night);color:var(--ivory);border-color:var(--night)}
+.sendrow .btn.dark:hover{background:var(--night-3)}
+.sendrow .btn.line{color:var(--ink);border-color:#c9bea9}
+.sendrow .btn.line:hover{border-color:var(--ink)}
+.hint{font-size:12.5px;color:var(--muted);margin-top:12px}
+
+.channels{display:grid;gap:0;background:var(--paper);box-shadow:0 30px 60px -40px rgba(12,19,34,.55)}
+.ch{display:flex;align-items:center;gap:16px;padding:18px 22px;border-bottom:1px solid var(--line);transition:.25s;cursor:pointer;width:100%;font:inherit;color:inherit;text-align:right;background:none;border-left:0;border-right:0;border-top:0}
+.ch:last-child{border-bottom:0}
+.ch:hover{background:#fff;padding-right:28px}
+.ch .ic{width:40px;height:40px;display:grid;place-items:center;color:var(--gold);border:1px solid var(--line);flex:none}
+.ch .ic svg{width:19px;height:19px}
+.ch b{display:block;font-size:15px}
+.ch small{font-size:13px;color:var(--muted);direction:ltr;display:block;text-align:right}
+.ch .go{margin-right:auto;color:var(--gold-d);font-size:18px;transition:.25s}
+.ch:hover .go{transform:translateX(-4px)}
+
+footer{background:var(--night);color:var(--muted-d);font-size:13px}
+footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px;padding-top:30px;padding-bottom:30px}
+footer b{color:var(--gold)}
+
+.toast{position:fixed;bottom:24px;left:50%;transform:translate(-50%,120px);background:var(--night);color:var(--ivory);border:1px solid var(--gold);padding:10px 20px;font-size:14px;transition:.3s;z-index:20}
+.toast.show{transform:translate(-50%,0)}
+
+.rv{opacity:0;transform:translateY(22px);transition:opacity .8s,transform .8s}
+.rv.in{opacity:1;transform:none}
+.hero-in > *{animation:up .9s cubic-bezier(.2,.7,.2,1) both}
+.hero-in > :nth-child(2){animation-delay:.15s}
+@keyframes up{from{opacity:0;transform:translateY(24px)}}
+
+@media (max-width:900px){
+  .nav ul{display:none}
+  .hero-in{grid-template-columns:1fr;gap:56px;padding:48px 0 72px}
+  .portrait{order:-1;width:min(300px,78%)}
+  .seal{width:100px;height:100px;left:-36px}
+  .head,.body-grid{grid-template-columns:1fr;gap:10px}
+  .head .no{width:fit-content}
+  .areas{grid-template-columns:1fr 1fr}
+  .stats{grid-template-columns:1fr 1fr}
+  .stat:nth-child(2){border-left:0}
+  .split,.contact{grid-template-columns:1fr}
+  .edu,.courses{grid-template-columns:1fr}
+  .tl .ev{grid-template-columns:1fr;gap:2px}
+  section.art{padding:72px 0}
+}
+@media (max-width:560px){
+  .areas{grid-template-columns:1fr}
+  .stat b{font-size:48px}
+  .notice{padding:32px 22px 26px}
+  .nav .brand span{display:none}
+}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.rv{opacity:1;transform:none}}
+</style>
+</head>
+<body>
+
+<!-- ================= HERO ================= -->
+<header class="hero">
+  <svg class="scales" viewBox="0 0 200 200" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" aria-hidden="true">
+    <circle cx="100" cy="30" r="6"/><path d="M100 36v130M70 172h60M78 166h44M30 52h140M100 52"/>
+    <path d="M30 52 8 110h44zM170 52l-22 58h44z"/><path d="M8 110a22 10 0 0 0 44 0M148 110a22 10 0 0 0 44 0"/>
+  </svg>
+  <div class="wrap">
+    <nav class="nav">
+      <a class="brand" href="#"><svg viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round"><path d="M32 12v38M20 50h24M14 20h36M14 20l-7 16h14zM50 20l-7 16h14z"/></svg><span>کریم‌زاده بارنجی</span></a>
+      <ul><li><a href="#about">معرفی</a></li><li><a href="#areas">حوزه‌ها</a></li><li><a href="#record">کارنامه</a></li><li><a href="#cv">سوابق</a></li></ul>
+      <a class="cta-s" href="#contact">درخواست مشاوره</a>
+    </nav>
+
+    <div class="hero-in">
+      <div>
+        <div class="eyebrow">کارآموز وکالت دادگستری</div>
+        <h1 class="name">حسین کریم‌زاده<small>بارنجی</small></h1>
+        <div class="orn" style="max-width:420px"><i></i></div>
+        <p class="sub">امور حقوقی، قراردادها، مدیریت دعاوی و پیگیری‌های سازمانی؛ از تنظیم دادخواست و لایحه تا حضور در دادسرا، دادگاه و اجرای احکام.</p>
+        <div class="meta"><span>عضو <b>کانون وکلای دادگستری مرکز</b></span><span>شماره پروانه <b>۴۴۲۲۳</b></span><span>تهران</span></div>
+        <div class="cta">
+          <a class="btn gold" data-wa href="#"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm4.5 12.1c-.2-.1-1.5-.7-1.7-.8s-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.3-.4.8-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.2.6a2.7 2.7 0 0 0 1.8-1.2 2.2 2.2 0 0 0 .1-1.2c0-.1-.2-.2-.4-.3Z"/></svg>گفتگو در واتساپ</a>
+          <a class="btn ghost" data-tg href="#"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M21.9 4.3 18.7 19.4c-.2 1-.9 1.3-1.7.8l-4.8-3.5-2.3 2.2c-.3.3-.5.5-1 .5l.3-4.9 8.9-8c.4-.3-.1-.5-.6-.2L6.6 13.2l-4.7-1.5c-1-.3-1-1 .2-1.5L20.5 3c.9-.3 1.6.2 1.4 1.3Z"/></svg>تلگرام</a>
+          <a class="btn ghost" href="tel:+989124110291"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M6.6 10.8a15 15 0 0 0 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1A17 17 0 0 1 3 4c0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.3.2 2.5.6 3.6.1.3 0 .7-.2 1l-2.3 2.2Z"/></svg>تماس</a>
+        </div>
+      </div>
+
+      <figure class="portrait">
+        <div class="frame">
+          <img src="img/hossein.jpg" alt="حسین کریم‌زاده بارنجی در دفتر کار" width="640" height="640">
+        </div>
+        <figcaption><b>حسین کریم‌زاده بارنجی</b>کارآموز وکالت · تهران</figcaption>
+        <svg class="seal" viewBox="0 0 120 120" aria-label="شماره پروانه ۴۴۲۲۳">
+          <circle cx="60" cy="60" r="58" fill="#0c1322" stroke="currentColor" stroke-width="1"/>
+          <circle cx="60" cy="60" r="40" fill="none" stroke="currentColor" stroke-width=".8"/>
+          <g class="ring"><circle cx="60" cy="60" r="50" fill="none" stroke="currentColor" stroke-width="5" stroke-dasharray="1 4.24" opacity=".75"/></g>
+          <text x="60" y="44" text-anchor="middle" font-family="Vazirmatn" font-size="7.5" font-weight="700" fill="currentColor">کانون وکلای مرکز</text>
+          <text x="60" y="88" text-anchor="middle" font-family="Vazirmatn" font-size="7.5" fill="#9aa3b5">شماره پروانه</text>
+          <text x="60" y="72" text-anchor="middle" font-family="Naskh,serif" font-weight="700" font-size="20" fill="currentColor">۴۴۲۲۳</text>
+        </svg>
+      </figure>
+    </div>
+  </div>
+</header>
+
+<main>
+  <!-- ماده ۱ -->
+  <section class="art rv" id="about">
+    <div class="wrap">
+      <div class="head"><div class="no">مادهٔ ۱</div><h2>معرفی</h2></div>
+      <div class="body-grid"><div></div>
+        <p class="lead">
+          دانش‌آموخته حقوق و کارآموز وکالت کانون وکلای دادگستری مرکز، با تجربه عملی در
+          <strong>مدیریت و پیگیری پرونده‌های قضایی</strong>، <strong>تنظیم و بررسی قراردادها</strong>،
+          تدوین دادخواست و لایحه، تحلیل حقوقی و مستندسازی. فعال در اداره حقوقی کانون و پذیرش مستقل پرونده‌ها
+          در حدود صلاحیت قانونی؛ با پیشینه تحصیل در مهندسی صنایع و تجربه اجرایی در مجموعه‌های عمرانی و ساختمانی.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ماده ۲ -->
+  <section class="art rv" id="areas">
+    <div class="wrap">
+      <div class="head"><div class="no">مادهٔ ۲</div><div><h2>حوزه‌های فعالیت</h2><p>پذیرش پرونده در حدود صلاحیت قانونی کارآموز وکالت</p></div></div>
+      <div class="areas">
+        <div class="area"><span class="n">۰۱</span><h3>دعاوی ملکی و مالکیت</h3><p>اختلافات ملکی، اثبات مالکیت، اراضی وقفی و شهرک‌های صنعتی</p></div>
+        <div class="area"><span class="n">۰۲</span><h3>قراردادها</h3><p>تنظیم و بررسی قراردادهای خصوصی و مشارکت در ساخت؛ تحلیل ریسک قراردادی</p></div>
+        <div class="area"><span class="n">۰۳</span><h3>مطالبات مالی</h3><p>وصول مطالبات و دعاوی قراردادی، پیگیری تا اجرای احکام</p></div>
+        <div class="area"><span class="n">۰۴</span><h3>موجر و مستأجر</h3><p>تخلیه، اجاره‌نامه و اختلافات ناشی از روابط استیجاری</p></div>
+        <div class="area"><span class="n">۰۵</span><h3>خانواده و کیفری</h3><p>پیگیری پرونده‌های خانواده و شکواییه‌های کیفری در دادسرا و دادگاه</p></div>
+        <div class="area"><span class="n">۰۶</span><h3>پیگیری اداری و ثبتی</h3><p>امور اداری، ثبتی و پیگیری نزد نهادها و سامانه‌های قضایی</p></div>
+      </div>
+      <div class="docs"><b>تنظیم اسناد:</b><span>دادخواست</span><span>شکواییه</span><span>لایحه</span><span>اظهارنامه</span><span>اعتراض به نظر کارشناسی</span><span>اعتراض به رأی</span></div>
+    </div>
+  </section>
+
+  <!-- ماده ۳ -->
+  <section class="art record rv" id="record">
+    <div class="wrap">
+      <div class="head"><div class="no">مادهٔ ۳</div><div><h2>کارنامه قضایی</h2><p>آمار تا ۲۵ آذر ۱۴۰۵</p></div></div>
+      <div class="stats">
+        <div class="stat"><b data-count="52">۰</b><span>مورد در فهرست عدل ایران</span></div>
+        <div class="stat"><b data-count="40">۰</b><span>پرونده در سامانه استعلام وکلا</span></div>
+        <div class="stat"><b data-count="26">۰</b><span>پرونده مختومه</span></div>
+        <div class="stat"><b data-count="14">۰</b><span>پرونده جاری</span></div>
+      </div>
+      <div class="split">
+        <div>
+          <div class="bar" aria-hidden="true"><i style="flex:29;background:var(--gold)"></i><i style="flex:6;background:#8d97ad"></i><i style="flex:5;background:#4b5674"></i></div>
+          <div class="legend"><span><em style="background:var(--gold)"></em>۲۹ حقوقی</span><span><em style="background:#8d97ad"></em>۶ خانواده</span><span><em style="background:#4b5674"></em>۵ کیفری</span></div>
+        </div>
+        <div class="clean"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 3 4 6v6c0 4.5 3.4 8.3 8 9 4.6-.7 8-4.5 8-9V6l-8-3Z"/><path d="m8.5 12 2.5 2.5 4.5-5"/></svg>فاقد محکومیت قطعی انتظامی</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ماده ۴ -->
+  <section class="art rv" id="cv">
+    <div class="wrap">
+      <div class="head"><div class="no">مادهٔ ۴</div><h2>سوابق و تحصیلات</h2></div>
+      <div class="tl">
+        <div class="ev"><time>مرداد ۱۴۰۵ تاکنون</time><div><h3>اداره حقوقی کانون وکلای دادگستری مرکز<span class="now">جاری</span></h3><p>پیگیری پرونده‌های تظاهر به وکالت و مؤسسات حقوقی غیرمجاز؛ بررسی میدانی و گردآوری ادله، تنظیم لایحه و انجام مأموریت‌های رسمی به نمایندگی از کانون نزد شهرداری تهران، سازمان آتش‌نشانی و دفاتر خدمات الکترونیک.</p></div></div>
+        <div class="ev"><time>۱۴۰۵ تاکنون</time><div><h3>وکالت و خدمات حقوقی<span class="now">جاری</span></h3><p>پذیرش مستقل پرونده‌ها و همکاری با دفاتر وکالت؛ حضور در جلسات دادرسی در دادگاه‌های بدوی، تجدیدنظر، دادسرا و اجرای احکام.</p></div></div>
+        <div class="ev"><time>فروردین تا شهریور ۱۴۰۴</time><div><h3>مسئول دفتر، مجموعه عمرانی و ساختمانی</h3><p>مدیریت امور اداری و اجرایی، مکاتبات رسمی، مستندات و هماهنگی‌های سازمانی.</p></div></div>
+        <div class="ev"><time>۱۴۰۲ تاکنون</time><div><h3>پژوهش و مطالعات مستقل حقوقی</h3><p>حقوق عمومی، حقوق اداری، حقوق تطبیقی و تحلیل نهادی؛ بررسی قوانین، مقررات و آرای قضایی.</p></div></div>
+      </div>
+
+      <div class="sub-h">تحصیلات</div>
+      <div class="edu">
+        <div><b>کارشناسی حقوق</b><span>دانشگاه علم و فرهنگ · ۱۳۹۷–۱۴۰۰</span></div>
+        <div><b>کارشناسی ارشد حقوق بین‌الملل</b><span>دانشگاه شهید بهشتی · ۱۴۰۲–۱۴۰۳ (سابقه تحصیل)</span></div>
+        <div><b>مهندسی صنایع</b><span>دانشگاه علم و صنعت ایران · ۱۳۹۴–۱۳۹۷ (سابقه تحصیل)</span></div>
+      </div>
+
+      <div class="sub-h">دوره‌های تخصصی بین‌المللی</div>
+      <ul class="courses">
+        <li>American Contract Law <i>Yale Law School</i></li>
+        <li>Introduction to American Law <i>University of Pennsylvania</i></li>
+        <li>Ethics for Judges, Prosecutors &amp; Lawyers <i>Council of Europe</i></li>
+        <li>Introduction to International Humanitarian Law <i>ICRC</i></li>
+        <li>Madrid System <i>WIPO</i></li>
+        <li>AI and Legal Issues <i>Politecnico di Milano</i></li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- ماده ۵ -->
+  <section class="art contact-s rv" id="contact">
+    <div class="wrap">
+      <div class="head"><div class="no">مادهٔ ۵</div><div><h2>ارتباط و درخواست مشاوره</h2><p>موضوع را بنویسید تا پیام آماده و از راه دلخواه ارسال شود؛ یا مستقیم تماس بگیرید.</p></div></div>
+      <div class="contact">
+        <form class="notice" onsubmit="return false">
+          <div class="lh"><span>بسمه تعالی</span><span id="today"></span></div>
+          <h3>اظهارنامه</h3>
+          <div class="field"><label for="f-name">از طرف</label><input id="f-name" placeholder="نام و نام خانوادگی" autocomplete="name"></div>
+          <div class="field"><label>به</label><span>حسین کریم‌زاده بارنجی، کارآموز وکالت</span></div>
+          <div class="field"><label for="f-sub">موضوع</label>
+            <select id="f-sub">
+              <option>درخواست مشاوره حقوقی</option><option>دعوای ملکی</option><option>تنظیم یا بررسی قرارداد</option>
+              <option>مطالبه وجه</option><option>موجر و مستأجر</option><option>خانواده</option><option>شکایت کیفری</option><option>سایر</option>
+            </select></div>
+          <div class="field"><label for="f-msg">شرح</label><textarea id="f-msg" placeholder="خلاصه‌ای از موضوع…"></textarea></div>
+          <div class="sendrow">
+            <button class="btn dark" data-send="wa">ارسال با واتساپ</button>
+            <button class="btn line" data-send="tg">تلگرام</button>
+            <button class="btn line" data-send="mail">ایمیل</button>
+          </div>
+          <p class="hint">برای تلگرام، متن پیام کپی می‌شود تا در گفتگو جای‌گذاری کنید.</p>
+        </form>
+
+        <div class="channels">
+          <a class="ch" href="tel:+989124110291"><span class="ic"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M6.6 10.8a15 15 0 0 0 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1A17 17 0 0 1 3 4c0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.3.2 2.5.6 3.6.1.3 0 .7-.2 1l-2.3 2.2Z"/></svg></span><span><b>تماس تلفنی</b><small>0912 411 0291</small></span><span class="go">←</span></a>
+          <a class="ch" data-wa href="#"><span class="ic"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm4.5 12.1c-.2-.1-1.5-.7-1.7-.8s-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.3-.4.8-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.2.6a2.7 2.7 0 0 0 1.8-1.2 2.2 2.2 0 0 0 .1-1.2c0-.1-.2-.2-.4-.3Z"/></svg></span><span><b>واتساپ</b><small>+98 912 411 0291</small></span><span class="go">←</span></a>
+          <a class="ch" data-tg href="#"><span class="ic"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M21.9 4.3 18.7 19.4c-.2 1-.9 1.3-1.7.8l-4.8-3.5-2.3 2.2c-.3.3-.5.5-1 .5l.3-4.9 8.9-8c.4-.3-.1-.5-.6-.2L6.6 13.2l-4.7-1.5c-1-.3-1-1 .2-1.5L20.5 3c.9-.3 1.6.2 1.4 1.3Z"/></svg></span><span><b>تلگرام</b><small>+98 912 411 0291</small></span><span class="go">←</span></a>
+          <a class="ch" href="mailto:vakilkarimzadeh@gmail.com"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="5" width="18" height="14"/><path d="m3 6 9 7 9-7"/></svg></span><span><b>ایمیل</b><small>vakilkarimzadeh@gmail.com</small></span><span class="go">←</span></a>
+          <a class="ch" href="https://www.instagram.com/vakilkarimzadeh/" target="_blank" rel="noopener"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r=".8" fill="currentColor"/></svg></span><span><b>اینستاگرام</b><small>@vakilkarimzadeh</small></span><span class="go">←</span></a>
+          <button class="ch" id="vcard" type="button"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="5" width="18" height="14"/><circle cx="9" cy="11" r="2.2"/><path d="M5.5 16c.6-1.6 1.9-2.4 3.5-2.4s2.9.8 3.5 2.4M15 10h3M15 13h3"/></svg></span><span><b>ذخیره در مخاطبین</b><small>vCard</small></span><span class="go">↓</span></button>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <span><b>تبصره:</b> مطالب این صفحه صرفاً جنبه معرفی دارد و مشاوره حقوقی محسوب نمی‌شود.</span>
+    <span>حسین کریم‌زاده بارنجی · تهران</span>
+  </div>
+</footer>
+
+<div class="toast" id="toast"></div>
+
+<script>
+const PHONE = "989124110291";
+const WA = "https://wa.me/" + PHONE;
+const TG = "https://t.me/+" + PHONE;
+const MAIL = "vakilkarimzadeh@gmail.com";
+const fa = n => String(n).replace(/\d/g, d => "۰۱۲۳۴۵۶۷۸۹"[d]);
+
+document.querySelectorAll("[data-wa]").forEach(a => { a.href = WA; a.target = "_blank"; a.rel = "noopener"; });
+document.querySelectorAll("[data-tg]").forEach(a => { a.href = TG; a.target = "_blank"; a.rel = "noopener"; });
+try { document.getElementById("today").textContent = "تاریخ: " + new Intl.DateTimeFormat("fa-IR-u-ca-persian", {year:"numeric", month:"long", day:"numeric"}).format(new Date()); } catch(e){}
+
+function toast(t){ const el = document.getElementById("toast"); el.textContent = t; el.classList.add("show"); clearTimeout(el._t); el._t = setTimeout(() => el.classList.remove("show"), 2600); }
+
+function compose(){
+  const name = document.getElementById("f-name").value.trim();
+  const sub = document.getElementById("f-sub").value;
+  const msg = document.getElementById("f-msg").value.trim();
+  return `سلام آقای کریم‌زاده،\n${name ? "اینجانب " + name + " هستم.\n" : ""}موضوع: ${sub}${msg ? "\n\n" + msg : ""}`;
+}
+document.querySelectorAll("[data-send]").forEach(b => b.addEventListener("click", async () => {
+  const text = compose(), kind = b.dataset.send;
+  if (kind === "wa") window.open(WA + "?text=" + encodeURIComponent(text), "_blank");
+  else if (kind === "mail") location.href = `mailto:${MAIL}?subject=${encodeURIComponent(document.getElementById("f-sub").value)}&body=${encodeURIComponent(text)}`;
+  else { try { await navigator.clipboard.writeText(text); toast("متن پیام کپی شد؛ در تلگرام جای‌گذاری کنید"); } catch(e){} setTimeout(() => window.open(TG, "_blank"), 500); }
+}));
+
+document.getElementById("vcard").addEventListener("click", () => {
+  const v = ["BEGIN:VCARD","VERSION:3.0","N:کریم‌زاده بارنجی;حسین;;;","FN:حسین کریم‌زاده بارنجی","TITLE:کارآموز وکالت دادگستری","ORG:کانون وکلای دادگستری مرکز","TEL;TYPE=CELL:+989124110291","EMAIL:"+MAIL,"URL:"+location.origin,"NOTE:Instagram: @vakilkarimzadeh","END:VCARD"].join("\r\n");
+  const a = document.createElement("a");
+  a.href = URL.createObjectURL(new Blob([v], {type:"text/vcard;charset=utf-8"}));
+  a.download = "Hossein-Karimzadeh.vcf"; a.click();
+  toast("کارت ویزیت ذخیره شد");
+});
+
+const io = new IntersectionObserver(es => es.forEach(e => {
+  if (!e.isIntersecting) return;
+  e.target.classList.add("in");
+  e.target.querySelectorAll("[data-count]").forEach(el => {
+    const end = +el.dataset.count, t0 = performance.now(), dur = 1600;
+    (function step(t){ const p = Math.min(1,(t - t0)/dur); el.textContent = fa(Math.round(end * (1 - Math.pow(1-p,3)))); if (p < 1) requestAnimationFrame(step); })(t0);
+  });
+  io.unobserve(e.target);
+}), {threshold:.12});
+document.querySelectorAll(".rv").forEach(el => io.observe(el));
+</script>
+</body>
+</html>
