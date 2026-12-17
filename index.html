@@ -141,6 +141,34 @@ section.record .head .no{color:var(--gold)}
 .courses li{list-style:none;padding:11px 0;border-bottom:1px solid var(--line);display:flex;justify-content:space-between;gap:12px;font-size:14.5px}
 .courses li i{color:var(--muted);font-style:normal;font-size:13px}
 
+/* verify (license inquiry) */
+.verify{display:grid;grid-template-columns:1.05fr .95fr;background:var(--paper);border:1px solid var(--line);box-shadow:0 30px 60px -40px rgba(12,19,34,.45)}
+.vcard{padding:34px 34px 30px;border-left:1px solid var(--line);position:relative}
+.vcard .vname{font-family:Naskh,serif;font-size:clamp(24px,2.6vw,30px);line-height:1.6}
+.vcard .vrole{color:var(--gold-d);font-weight:700;font-size:14.5px}
+.vlist{margin-top:20px;border-top:1px solid var(--line)}
+.vlist div{display:grid;grid-template-columns:150px 1fr;gap:12px;padding:12px 0;border-bottom:1px solid var(--line);font-size:14.5px;align-items:center}
+.vlist dt{color:var(--muted);font-weight:700}
+.vlist dd{font-weight:800}
+.vno{display:flex;align-items:center;gap:12px;flex-wrap:wrap}
+.vno b{font-family:Naskh,serif;font-size:26px;line-height:1.4;letter-spacing:1px}
+.copy{font:inherit;font-size:12.5px;font-weight:700;color:var(--gold-d);background:none;border:1px solid var(--line);padding:2px 12px;cursor:pointer;transition:.25s}
+.copy:hover{border-color:var(--gold-d)}
+.vlinks{padding:34px;display:flex;flex-direction:column;justify-content:center;gap:12px}
+.vlinks p{font-size:15px;color:#3a4152;line-height:2.05;margin-bottom:8px}
+.vlinks .btn{justify-content:space-between;font-size:14.5px;padding:14px 20px}
+.vlinks .btn small{display:block;font-weight:400;font-size:12px;opacity:.75;direction:ltr;text-align:right;line-height:1.5}
+.vlinks .btn > span{line-height:1.6}
+.vlinks .btn.ghost{background:#fff}
+.emb{display:inline-block;flex:none;width:28px;aspect-ratio:178/192;background:currentColor;-webkit-mask:url(img/icbar-emblem.png) center/contain no-repeat;mask:url(img/icbar-emblem.png) center/contain no-repeat;vertical-align:middle}
+.vorg{display:flex;align-items:center;gap:10px}
+.vorg .emb{width:30px;color:var(--gold-d)}
+.vbt{display:flex;align-items:center;gap:14px}
+.vlinks .btn .vbt .emb{width:30px;color:var(--gold)}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.vnote{font-size:12.5px;color:var(--muted);margin-top:6px;line-height:1.9}
+.btn:focus-visible,.copy:focus-visible,.fverify a:focus-visible{outline:2px solid var(--gold);outline-offset:3px}
+
 /* contact */
 section.contact-s{background:var(--ivory-2)}
 .contact{display:grid;grid-template-columns:1.1fr .9fr;gap:32px;align-items:start}
@@ -175,6 +203,12 @@ section.contact-s{background:var(--ivory-2)}
 footer{background:var(--night);color:var(--muted-d);font-size:13px}
 footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px;padding-top:30px;padding-bottom:30px}
 footer b{color:var(--gold)}
+footer .fverify{border-bottom:1px solid var(--line-d);padding-top:22px;padding-bottom:22px;align-items:center;gap:8px 24px}
+footer .fverify span{color:var(--ivory)}
+footer .fverify nav{display:flex;flex-wrap:wrap;gap:6px 20px}
+footer .fverify a{display:inline-flex;align-items:center;gap:7px;color:var(--gold);border-bottom:1px solid var(--line-d);transition:.25s}
+footer .fverify a:hover{border-bottom-color:var(--gold)}
+footer .fverify .emb{width:16px}
 
 .toast{position:fixed;bottom:24px;left:50%;transform:translate(-50%,120px);background:var(--night);color:var(--ivory);border:1px solid var(--gold);padding:10px 20px;font-size:14px;transition:.3s;z-index:20}
 .toast.show{transform:translate(-50%,0)}
@@ -216,6 +250,8 @@ footer b{color:var(--gold)}
   .split,.contact{grid-template-columns:1fr}
   .edu,.courses{grid-template-columns:1fr}
   .tl .ev{grid-template-columns:1fr;gap:2px}
+  .verify{grid-template-columns:1fr}
+  .vcard{border-left:0;border-bottom:1px solid var(--line)}
   section.art{padding:72px 0}
 }
 @media (max-width:560px){
@@ -224,6 +260,9 @@ footer b{color:var(--gold)}
   .notice{padding:32px 22px 26px}
   .nav{padding:16px 0}
   .nav .cta-s{padding:6px 14px;font-size:13px}
+  .vcard,.vlinks{padding:26px 20px}
+  .vlist div{grid-template-columns:1fr;gap:0;padding:10px 0}
+  .vlinks .btn{padding:13px 16px}
 }
 @media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.rv{opacity:1;transform:none}}
 </style>
@@ -239,7 +278,7 @@ footer b{color:var(--gold)}
   <div class="wrap">
     <nav class="nav">
       <a class="brand" href="#"><svg viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round"><path d="M32 12v38M20 50h24M14 20h36M14 20l-7 16h14zM50 20l-7 16h14z"/></svg><span>کریم‌زاده بارنجی</span></a>
-      <ul><li><a href="#about">معرفی</a></li><li><a href="#areas">حوزه‌ها</a></li><li><a href="#record">کارنامه</a></li><li><a href="#cv">سوابق</a></li></ul>
+      <ul><li><a href="#about">معرفی</a></li><li><a href="#areas">حوزه‌ها</a></li><li><a href="#record">کارنامه</a></li><li><a href="#verify">استعلام پروانه</a></li><li><a href="#cv">سوابق</a></li></ul>
       <a class="cta-s" href="#contact">درخواست مشاوره</a>
     </nav>
 
@@ -332,10 +371,41 @@ footer b{color:var(--gold)}
     </div>
   </section>
 
-  <!-- ماده ۴ -->
+  <!-- ماده ۴: استعلام پروانه -->
+  <section class="art rv" id="verify" aria-labelledby="verify-h">
+    <div class="wrap">
+      <div class="head"><div class="no">مادهٔ ۴</div><div><h2 id="verify-h">استعلام پروانه و اعتبار حرفه‌ای</h2><p>بررسی اطلاعات حرفه‌ای از طریق مراجع رسمی</p></div></div>
+      <div class="verify">
+        <div class="vcard">
+          <div class="vname">حسین کریم‌زاده بارنجی</div>
+          <div class="vrole">کارآموز وکالت دادگستری</div>
+          <dl class="vlist">
+            <div><dt>مرجع صادرکننده پروانه</dt><dd class="vorg"><i class="emb" aria-hidden="true"></i>کانون وکلای دادگستری مرکز</dd></div>
+            <div><dt>شماره پروانه</dt><dd class="vno"><b>۴۴۲۲۳</b><button class="copy" type="button" data-copy="44223" aria-label="کپی شماره پروانه">کپی شماره</button></dd></div>
+          </dl>
+        </div>
+        <div class="vlinks">
+          <p>به‌منظور شفافیت و اطمینان مراجعین محترم، امکان بررسی اطلاعات حرفه‌ای و استعلام پروانه وکالت از طریق مراجع رسمی زیر فراهم است.</p>
+          <a class="btn gold" href="https://icbar.org/fa/directory/44223" target="_blank" rel="noopener noreferrer external">
+            <span class="vbt"><i class="emb" aria-hidden="true"></i><span>مشاهده پروفایل رسمی در کانون وکلا<small>icbar.org</small></span></span>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M14 4h6v6M20 4l-9 9M18 14v6H4V6h6"/></svg>
+            <span class="sr">(در تب جدید باز می‌شود)</span>
+          </a>
+          <a class="btn ghost" href="https://stelam.eadl.ir/getlawyer" target="_blank" rel="noopener noreferrer external">
+            <span>استعلام از سامانه قوه قضاییه<small>stelam.eadl.ir</small></span>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M14 4h6v6M20 4l-9 9M18 14v6H4V6h6"/></svg>
+            <span class="sr">(در تب جدید باز می‌شود)</span>
+          </a>
+          <p class="vnote">پیوندها به وب‌سایت رسمی مراجع یادشده باز می‌شوند و نتیجه استعلام صرفاً توسط همان مراجع اعلام می‌شود. در سامانه قوه قضاییه، شماره پروانه را وارد کنید.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ماده ۵ -->
   <section class="art rv" id="cv">
     <div class="wrap">
-      <div class="head"><div class="no">مادهٔ ۴</div><h2>سوابق و تحصیلات</h2></div>
+      <div class="head"><div class="no">مادهٔ ۵</div><h2>سوابق و تحصیلات</h2></div>
       <div class="tl">
         <div class="ev"><time>مرداد ۱۴۰۵ تاکنون</time><div><h3>اداره حقوقی کانون وکلای دادگستری مرکز<span class="now">جاری</span></h3><p>پیگیری پرونده‌های تظاهر به وکالت و مؤسسات حقوقی غیرمجاز؛ بررسی میدانی و گردآوری ادله، تنظیم لایحه و انجام مأموریت‌های رسمی به نمایندگی از کانون نزد شهرداری تهران، سازمان آتش‌نشانی و دفاتر خدمات الکترونیک.</p></div></div>
         <div class="ev"><time>۱۴۰۵ تاکنون</time><div><h3>وکالت و خدمات حقوقی<span class="now">جاری</span></h3><p>پذیرش مستقل پرونده‌ها و همکاری با دفاتر وکالت؛ حضور در جلسات دادرسی در دادگاه‌های بدوی، تجدیدنظر، دادسرا و اجرای احکام.</p></div></div>
@@ -362,10 +432,10 @@ footer b{color:var(--gold)}
     </div>
   </section>
 
-  <!-- ماده ۵ -->
+  <!-- ماده ۶ -->
   <section class="art contact-s rv" id="contact">
     <div class="wrap">
-      <div class="head"><div class="no">مادهٔ ۵</div><div><h2>ارتباط و درخواست مشاوره</h2><p>موضوع را بنویسید تا پیام آماده و از راه دلخواه ارسال شود؛ یا مستقیم تماس بگیرید.</p></div></div>
+      <div class="head"><div class="no">مادهٔ ۶</div><div><h2>ارتباط و درخواست مشاوره</h2><p>موضوع را بنویسید تا پیام آماده و از راه دلخواه ارسال شود؛ یا مستقیم تماس بگیرید.</p></div></div>
       <div class="contact">
         <form class="notice" onsubmit="return false">
           <div class="lh"><span>بسمه تعالی</span><span id="today"></span></div>
@@ -400,6 +470,10 @@ footer b{color:var(--gold)}
 </main>
 
 <footer>
+  <div class="wrap fverify">
+    <span>حسین کریم‌زاده بارنجی · کارآموز وکالت دادگستری · کانون وکلای دادگستری مرکز · شماره پروانه <b>۴۴۲۲۳</b></span>
+    <nav aria-label="استعلام پروانه"><a href="https://icbar.org/fa/directory/44223" target="_blank" rel="noopener noreferrer external"><i class="emb" aria-hidden="true"></i>پروفایل در کانون وکلا</a><a href="https://stelam.eadl.ir/getlawyer" target="_blank" rel="noopener noreferrer external">استعلام از سامانه قوه قضاییه</a></nav>
+  </div>
   <div class="wrap">
     <span><b>تبصره:</b> مطالب این صفحه صرفاً جنبه معرفی دارد و مشاوره حقوقی محسوب نمی‌شود.</span>
     <span>حسین کریم‌زاده بارنجی · تهران</span>
@@ -441,6 +515,10 @@ document.getElementById("vcard").addEventListener("click", () => {
   a.download = "Hossein-Karimzadeh.vcf"; a.click();
   toast("کارت ویزیت ذخیره شد");
 });
+
+document.querySelectorAll("[data-copy]").forEach(b => b.addEventListener("click", async () => {
+  try { await navigator.clipboard.writeText(b.dataset.copy); toast("شماره پروانه کپی شد"); } catch(e){}
+}));
 
 const io = new IntersectionObserver(es => es.forEach(e => {
   if (!e.isIntersecting) return;
