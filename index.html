@@ -38,34 +38,43 @@ a{color:inherit;text-decoration:none}
 .orn i{width:8px;height:8px;transform:rotate(45deg);border:1px solid var(--gold)}
 
 /* ================= HERO (dark, judicial) ================= */
-.hero{background:linear-gradient(180deg,#fbf9f4,#f1ebdf);color:var(--ink);position:relative;overflow:hidden;isolation:isolate;border-bottom:1px solid var(--line)}
+.hero{background:linear-gradient(180deg,#0b1220,#111a2d);color:var(--ivory);position:relative;overflow:hidden;isolation:isolate;border-bottom:1px solid var(--line-d)}
 .hero:before{ /* subtle vignette + gold glow */
   content:"";position:absolute;inset:0;z-index:-1;
-  background:radial-gradient(900px 520px at 78% 30%,rgba(198,161,91,.12),transparent 60%),
-             radial-gradient(700px 500px at 10% 90%,rgba(60,90,160,.06),transparent 60%);
+  background:radial-gradient(900px 520px at 78% 30%,rgba(198,161,91,.10),transparent 60%),
+             radial-gradient(700px 500px at 10% 90%,rgba(60,90,160,.16),transparent 60%);
 }
-.hero .scales{position:absolute;left:-90px;top:50%;width:560px;transform:translateY(-50%);opacity:.12;z-index:-1;color:var(--gold)}
-.nav{display:flex;justify-content:space-between;align-items:center;padding:22px 0;border-bottom:1px solid var(--line);font-size:13.5px;color:var(--muted)}
-.nav .brand{display:flex;align-items:center;gap:10px;color:var(--ink);font-weight:800}
-.nav .brand .emb{width:32px;color:var(--gold-d)}
+.hero .scales{position:absolute;left:-90px;top:50%;width:560px;transform:translateY(-50%);opacity:.06;z-index:-1;color:var(--gold)}
+.nav{display:flex;justify-content:space-between;align-items:center;padding:20px 0;border-bottom:1px solid var(--line-d);font-size:13.5px;color:var(--muted-d)}
+.nav .brand{display:flex;align-items:center;gap:12px;color:var(--ivory)}
+.bmark{width:46px;height:46px;flex:none;display:grid;place-items:center;border-radius:50%;border:1px solid rgba(198,161,91,.55);background:radial-gradient(circle at 50% 35%,#1d2944,#0c1322 70%);box-shadow:inset 0 0 0 3px #0c1322,inset 0 0 0 4px rgba(198,161,91,.25)}
+.bmark .emb{width:27px;color:var(--gold)}
+.btxt{display:flex;flex-direction:column;line-height:1.45}
+.btxt b{font-weight:800;font-size:15px}
+.btxt small{font-size:11.5px;color:var(--gold);font-weight:500;letter-spacing:.2px}
 .nav ul{display:flex;gap:26px;list-style:none}
-.nav ul a:hover{color:var(--gold-d)}
-.nav .cta-s{border:1px solid var(--ink);color:var(--ink);padding:7px 18px;border-radius:2px;font-weight:700;transition:.25s}
-.nav .cta-s:hover{background:var(--ink);color:var(--ivory)}
+.nav ul a:hover{color:var(--gold)}
+.nav .cta-s{border:1px solid var(--gold);color:var(--gold);padding:7px 18px;border-radius:2px;font-weight:700;transition:.25s}
+.nav .cta-s:hover{background:var(--gold);color:var(--night)}
 
 .hero-in{display:grid;grid-template-columns:1.2fr .8fr;gap:64px;align-items:center;padding:80px 0 84px}
-.eyebrow{color:var(--gold-d);font-size:14px;font-weight:700;letter-spacing:.5px;display:flex;align-items:center;gap:12px}
+.eyebrow{color:var(--gold);font-size:14px;font-weight:700;letter-spacing:.5px;display:flex;align-items:center;gap:12px}
 .eyebrow:before,.eyebrow:after{content:"";width:36px;height:1px;background:var(--gold)}
 .eyebrow:after{display:none}
 h1.name{font-family:Naskh,serif;font-weight:700;font-size:clamp(36px,4.6vw,60px);line-height:1.5;margin:14px 0 18px;white-space:nowrap}
-h1.name span{background:linear-gradient(180deg,#c29a52,#8f6b2c);-webkit-background-clip:text;background-clip:text;color:transparent}
-.creds{display:grid;grid-template-columns:repeat(4,1fr);border-top:1px solid var(--line);margin-top:-1px}
-.creds div{padding:22px 0 26px;font-size:13.5px;color:var(--muted);border-left:1px solid var(--line);padding-right:22px}
+h1.name span{background:linear-gradient(180deg,#ead39f,#b98f45);-webkit-background-clip:text;background-clip:text;color:transparent}
+.creds{display:grid;grid-template-columns:repeat(4,1fr);border-top:1px solid var(--line-d);margin-top:-1px}
+.creds div{padding:22px 0 26px;font-size:13.5px;color:var(--muted-d);border-left:1px solid var(--line-d);padding-right:22px}
 .creds div:last-child{border-left:0}
-.creds b{display:block;font-family:Naskh,serif;font-size:26px;color:var(--ink);line-height:1.5}
-.hero .sub{font-size:17px;color:#3a4152;max-width:520px;margin-top:18px}
-.hero .meta{display:flex;flex-wrap:wrap;gap:10px 28px;margin-top:26px;font-size:14px;color:var(--muted)}
-.hero .meta b{color:var(--ink);font-weight:800}
+.creds b{display:block;font-family:Naskh,serif;font-size:26px;color:var(--ivory);line-height:1.5}
+.hero .sub{font-size:17px;color:#d6cfbf;max-width:520px;margin-top:18px}
+.hero .meta{display:flex;flex-wrap:wrap;gap:10px 28px;margin-top:26px;font-size:14px;color:var(--muted-d)}
+.hero .meta b{color:var(--ivory);font-weight:800}
+.hero .btn.gold{background:var(--gold);border-color:var(--gold);color:var(--night)}
+.hero .btn.gold svg{color:var(--night)}
+.hero .btn.gold:hover{background:#d8b672;border-color:#d8b672}
+.hero .btn.ghost{color:var(--ivory);border-color:rgba(244,239,230,.28)}
+.hero .btn.ghost:hover{border-color:var(--gold);color:var(--gold)}
 .cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:36px}
 .btn{display:inline-flex;align-items:center;gap:10px;padding:14px 26px;border-radius:2px;font-weight:700;font-size:15px;border:1px solid currentColor;transition:.25s;cursor:pointer;font-family:inherit;background:none;color:inherit}
 .btn svg{width:19px;height:19px}
@@ -77,12 +86,12 @@ h1.name span{background:linear-gradient(180deg,#c29a52,#8f6b2c);-webkit-backgrou
 
 /* portrait */
 .portrait{position:relative;justify-self:center;width:min(380px,100%)}
-.portrait .frame{position:relative;padding:12px;border:1px solid #d6c7a6;background:var(--paper);box-shadow:0 40px 70px -45px rgba(12,19,34,.55)}
-.portrait .frame:before{content:"";position:absolute;inset:-8px;border:1px solid rgba(156,123,60,.25);pointer-events:none}
+.portrait .frame{position:relative;padding:12px;border:1px solid rgba(198,161,91,.45);background:rgba(255,255,255,.03);box-shadow:0 40px 80px -40px rgba(0,0,0,.7)}
+.portrait .frame:before{content:"";position:absolute;inset:-8px;border:1px solid rgba(198,161,91,.16);pointer-events:none}
 .portrait img{display:block;width:100%;height:auto;aspect-ratio:4/5;object-fit:cover;object-position:52% 28%;filter:saturate(.85) contrast(1.05)}
 .portrait figcaption{position:absolute;bottom:28px;right:30px;z-index:2;font-size:13px;color:var(--ivory);line-height:1.7}
 .portrait figcaption b{display:block;font-family:Naskh,serif;font-size:19px}
-.seal{position:absolute;left:-54px;bottom:46px;width:128px;height:128px;z-index:3;color:var(--gold);filter:drop-shadow(0 12px 18px rgba(12,19,34,.3))}
+.seal{position:absolute;left:-58px;bottom:42px;width:136px;height:136px;z-index:3;color:var(--gold);filter:drop-shadow(0 14px 22px rgba(0,0,0,.55))}
 .seal .ring{animation:spin 40s linear infinite;transform-origin:50% 50%}
 @keyframes spin{to{transform:rotate(360deg)}}
 
@@ -237,11 +246,11 @@ footer .fverify .emb{width:16px}
   .cta .btn{flex:1;justify-content:center;padding:13px 10px}
   .cta .btn.gold{flex-basis:100%}
   .creds{grid-template-columns:repeat(3,1fr);text-align:center}
-  .creds div{padding:16px 6px;border-left:1px solid var(--line);font-size:0}
+  .creds div{padding:16px 6px;border-left:1px solid var(--line-d);font-size:0}
   .creds div:nth-child(2){display:none}
   .creds div:last-child{border-left:0}
   .creds b{font-size:15px;line-height:1.6}
-  .seal{width:100px;height:100px;left:-36px}
+  .seal{width:104px;height:104px;left:-38px}
   .head,.body-grid{grid-template-columns:1fr;gap:10px}
   .head .no{width:fit-content}
   .areas{grid-template-columns:1fr 1fr}
@@ -258,7 +267,10 @@ footer .fverify .emb{width:16px}
   .areas{grid-template-columns:1fr}
   .stat b{font-size:48px}
   .notice{padding:32px 22px 26px}
-  .nav{padding:16px 0}
+  .nav{padding:14px 0}
+  .bmark{width:40px;height:40px}
+  .bmark .emb{width:23px}
+  .btxt b{font-size:14px}
   .nav .cta-s{padding:6px 14px;font-size:13px}
   .vcard,.vlinks{padding:26px 20px}
   .vlist div{grid-template-columns:1fr;gap:0;padding:10px 0}
@@ -277,7 +289,7 @@ footer .fverify .emb{width:16px}
   </svg>
   <div class="wrap">
     <nav class="nav">
-      <a class="brand" href="#"><i class="emb" aria-hidden="true"></i><span>کریم‌زاده بارنجی</span></a>
+      <a class="brand" href="#"><span class="bmark"><i class="emb" aria-hidden="true"></i></span><span class="btxt"><b>کریم‌زاده بارنجی</b><small>کارآموز وکالت دادگستری</small></span></a>
       <ul><li><a href="#about">معرفی</a></li><li><a href="#areas">حوزه‌ها</a></li><li><a href="#record">کارنامه</a></li><li><a href="#verify">استعلام پروانه</a></li><li><a href="#cv">سوابق</a></li></ul>
       <a class="cta-s" href="#contact">درخواست مشاوره</a>
     </nav>
@@ -301,12 +313,19 @@ footer .fverify .emb{width:16px}
           <img src="img/hossein.jpg" alt="حسین کریم‌زاده بارنجی در دفتر کار" width="640" height="640">
         </div>
         <svg class="seal" viewBox="0 0 120 120" role="img" aria-label="کانون وکلای دادگستری مرکز، شماره پروانه ۴۴۲۲۳">
-          <circle cx="60" cy="60" r="58" fill="#0c1322" stroke="currentColor" stroke-width="1"/>
-          <circle cx="60" cy="60" r="40" fill="none" stroke="currentColor" stroke-width=".8"/>
-          <g class="ring"><circle cx="60" cy="60" r="50" fill="none" stroke="currentColor" stroke-width="5" stroke-dasharray="1 4.24" opacity=".75"/></g>
-          <image href="img/icbar-emblem-gold.png" x="46" y="25" width="28" height="30"/>
-          <text x="60" y="91" text-anchor="middle" font-family="Vazirmatn" font-size="7" fill="#9aa3b5">شماره پروانه</text>
-          <text x="60" y="78" text-anchor="middle" font-family="Naskh,serif" font-weight="700" font-size="18" fill="currentColor">۴۴۲۲۳</text>
+          <defs>
+            <radialGradient id="sealBg" cx="50%" cy="38%" r="65%"><stop offset="0" stop-color="#1e2a47"/><stop offset="1" stop-color="#0a101c"/></radialGradient>
+            <linearGradient id="sealGold" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ecd5a0"/><stop offset=".55" stop-color="#c6a15b"/><stop offset="1" stop-color="#9c7b3c"/></linearGradient>
+          </defs>
+          <circle cx="60" cy="60" r="58.5" fill="url(#sealBg)" stroke="url(#sealGold)" stroke-width="2"/>
+          <circle cx="60" cy="60" r="54.5" fill="none" stroke="url(#sealGold)" stroke-width=".5" opacity=".6"/>
+          <g class="ring"><circle cx="60" cy="60" r="50" fill="none" stroke="url(#sealGold)" stroke-width="4" stroke-dasharray=".8 3.6" opacity=".7"/></g>
+          <circle cx="60" cy="60" r="44.5" fill="none" stroke="url(#sealGold)" stroke-width="1"/>
+          <circle cx="60" cy="60" r="42.5" fill="none" stroke="url(#sealGold)" stroke-width=".4" opacity=".6"/>
+          <image href="img/icbar-emblem-gold.png" x="44" y="21" width="32" height="34.5"/>
+          <path d="M42 62h13M65 62h13" stroke="#c6a15b" stroke-width=".6" opacity=".8"/><rect x="58.3" y="60.3" width="3.4" height="3.4" transform="rotate(45 60 62)" fill="none" stroke="url(#sealGold)" stroke-width=".6"/>
+          <text x="60" y="81" text-anchor="middle" font-family="Naskh,serif" font-weight="700" font-size="18" fill="url(#sealGold)">۴۴۲۲۳</text>
+          <text x="60" y="93.5" text-anchor="middle" font-family="Vazirmatn" font-size="6.6" fill="#b9c0cd">شماره پروانه</text>
         </svg>
       </figure>
     </div>
