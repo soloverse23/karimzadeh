@@ -53,11 +53,15 @@ a{color:inherit;text-decoration:none}
 .nav .cta-s{border:1px solid var(--gold);color:var(--gold);padding:7px 18px;border-radius:2px;font-weight:700;transition:.25s}
 .nav .cta-s:hover{background:var(--gold);color:var(--night)}
 
-.hero-in{display:grid;grid-template-columns:1.2fr .8fr;gap:64px;align-items:center;padding:84px 0 96px}
+.hero-in{display:grid;grid-template-columns:1.2fr .8fr;gap:64px;align-items:center;padding:80px 0 84px}
 .eyebrow{color:var(--gold);font-size:14px;font-weight:700;letter-spacing:.5px;display:flex;align-items:center;gap:12px}
 .eyebrow:before{content:"";width:36px;height:1px;background:var(--gold)}
-h1.name{font-family:Naskh,serif;font-weight:700;font-size:clamp(44px,6.4vw,76px);line-height:1.45;margin:18px 0 6px;letter-spacing:-.5px}
-h1.name small{display:block;font-size:.5em;color:var(--muted-d);font-weight:700;margin-top:4px}
+h1.name{font-family:Naskh,serif;font-weight:700;font-size:clamp(36px,4.6vw,60px);line-height:1.5;margin:14px 0 18px;white-space:nowrap}
+h1.name span{background:linear-gradient(180deg,#e7cf98,#b98f45);-webkit-background-clip:text;background-clip:text;color:transparent}
+.creds{display:grid;grid-template-columns:repeat(4,1fr);border-top:1px solid var(--line-d);margin-top:-1px}
+.creds div{padding:22px 0 26px;font-size:13.5px;color:var(--muted-d);border-left:1px solid var(--line-d);padding-right:22px}
+.creds div:last-child{border-left:0}
+.creds b{display:block;font-family:Naskh,serif;font-size:26px;color:var(--ivory);line-height:1.5}
 .hero .sub{font-size:17px;color:#d9d2c3;max-width:520px;margin-top:18px}
 .hero .meta{display:flex;flex-wrap:wrap;gap:10px 28px;margin-top:26px;font-size:14px;color:var(--muted-d)}
 .hero .meta b{color:var(--ivory);font-weight:700}
@@ -184,6 +188,11 @@ footer b{color:var(--gold)}
   .nav ul{display:none}
   .hero-in{grid-template-columns:1fr;gap:56px;padding:48px 0 72px}
   .portrait{order:-1;width:min(300px,78%)}
+  h1.name{white-space:normal}
+  .creds{grid-template-columns:1fr 1fr}
+  .creds div:nth-child(2){border-left:0}
+  .creds div:nth-child(-n+2){border-bottom:1px solid var(--line-d)}
+  .creds b{font-size:21px}
   .seal{width:100px;height:100px;left:-36px}
   .head,.body-grid{grid-template-columns:1fr;gap:10px}
   .head .no{width:fit-content}
@@ -222,7 +231,7 @@ footer b{color:var(--gold)}
     <div class="hero-in">
       <div>
         <div class="eyebrow">کارآموز وکالت دادگستری</div>
-        <h1 class="name">حسین کریم‌زاده<small>بارنجی</small></h1>
+        <h1 class="name">حسین <span>کریم‌زاده بارنجی</span></h1>
         <div class="orn" style="max-width:420px"><i></i></div>
         <p class="sub">امور حقوقی، قراردادها، مدیریت دعاوی و پیگیری‌های سازمانی؛ از تنظیم دادخواست و لایحه تا حضور در دادسرا، دادگاه و اجرای احکام.</p>
         <div class="meta"><span>عضو <b>کانون وکلای دادگستری مرکز</b></span><span>شماره پروانه <b>۴۴۲۲۳</b></span><span>تهران</span></div>
@@ -237,7 +246,6 @@ footer b{color:var(--gold)}
         <div class="frame">
           <img src="img/hossein.jpg" alt="حسین کریم‌زاده بارنجی در دفتر کار" width="640" height="640">
         </div>
-        <figcaption><b>حسین کریم‌زاده بارنجی</b>کارآموز وکالت · تهران</figcaption>
         <svg class="seal" viewBox="0 0 120 120" aria-label="شماره پروانه ۴۴۲۲۳">
           <circle cx="60" cy="60" r="58" fill="#0c1322" stroke="currentColor" stroke-width="1"/>
           <circle cx="60" cy="60" r="40" fill="none" stroke="currentColor" stroke-width=".8"/>
@@ -247,6 +255,12 @@ footer b{color:var(--gold)}
           <text x="60" y="72" text-anchor="middle" font-family="Naskh,serif" font-weight="700" font-size="20" fill="currentColor">۴۴۲۲۳</text>
         </svg>
       </figure>
+    </div>
+    <div class="creds">
+      <div><b>۴۰ پرونده</b>ثبت در سامانه استعلام وکلا</div>
+      <div><b>۲۶ مختومه</b>و ۱۴ پرونده جاری</div>
+      <div><b>دادسرا تا اجرا</b>بدوی، تجدیدنظر و اجرای احکام</div>
+      <div><b>بدون سابقه انتظامی</b>فاقد محکومیت قطعی انتظامی</div>
     </div>
   </div>
 </header>
